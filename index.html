@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>PlateShelf · Support</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#122c3e;--body:#334e60;--sea:#006f70;--paper:#fff;--rule:#d7e6e9;--wash:#edf8f7}
+@media(prefers-color-scheme:dark){:root{--ink:#f1fafb;--body:#c5d8e2;--sea:#76ded8;--paper:#102331;--rule:#294452;--wash:#183846}}
+body{margin:0 auto;padding:0 24px;max-width:780px;font:17px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--body);background:var(--paper)}
+header,footer,.brand{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:24px 0;font-size:.94rem}
+header{border-bottom:1px solid var(--rule)}
+footer{margin:48px 0 20px;border-top:1px solid var(--rule)}
+a{color:var(--sea);font-weight:600;text-underline-offset:.18em;overflow-wrap:anywhere}
+a:hover{color:var(--ink)}a:focus-visible{outline:3px solid var(--sea);outline-offset:5px}
+.brand{font-size:1.3rem;font-weight:750;text-decoration:none;color:var(--ink);letter-spacing:-.025em}
+h1,h2{color:var(--ink);line-height:1.16;letter-spacing:-.03em;text-wrap:balance}
+h1{font-size:clamp(2.2rem,7vw,3.4rem);margin:48px 0 12px}
+h2{font-size:1.4rem;margin:36px 0 8px}
+p{margin:0 0 14px}
+.lead{font-size:1.22rem;line-height:1.48;max-width:35em}
+section{padding:22px 24px;margin:32px 0;background:var(--wash);border-radius:16px}
+section h2{margin-top:0}section :last-child{margin-bottom:0}
+strong{font-weight:600;color:var(--ink)}kbd{font:inherit;white-space:nowrap;font-weight:600}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="./">
+<svg viewBox="0 0 48 48" aria-hidden="true" width="44" height="44">
+<rect width="48" height="48" rx="12" fill="#143447"/>
+<path d="M6 30l18 9 18-9v3l-18 9-18-9z" fill="#adcbd4"/>
+<path d="M8 13l14-7 5 2.5v19L13 35l-5-2.5z" fill="#35c4bc"/><path d="M8 13l14-7 5 2.5-14 7z" fill="#81e5d8"/>
+<path d="M14 16l14-7 5 2.5v19l-14 7-5-2.5z" fill="#f3ab53"/><path d="M14 16l14-7 5 2.5-14 7z" fill="#ffd78b"/>
+<path d="M20 19l15-7 5 2.5v18l-15 7-5-2.5z" fill="#f57556"/><path d="M20 19l15-7 5 2.5-15 7z" fill="#ffac8d"/>
+<path d="M9 17l3 1.5m3 2l3 1.5m3 2l3 1.5" stroke="#fff" stroke-width="1.2"/>
+</svg> PlateShelf</a>
+<a href="privacy/">Privacy policy</a>
+</header>
+<main>
+<h1>PlateShelf support</h1>
+<p class="lead">Find, organise and preview 3MF projects and STL models on your Mac. Your files stay where you put them.</p>
+<section>
+<h2>Need a hand?</h2>
+<p>Email <a href="mailto:g.stienlet@gmail.com?subject=PlateShelf%20support">g.stienlet@gmail.com</a>. Include your PlateShelf and macOS versions, what you tried and what happened. Leave private filenames and models out of your first message.</p>
+</section>
+<h2>Try the examples</h2>
+<p>Choose <strong>Try an example</strong>, or use <strong>File → Open Example Library</strong>. Select Tidal.3mf, press Return and choose the second plate to see the catchall. Choose <strong>My Library</strong> to go back. Example edits last until you quit.</p>
+<h2>Add downloads without moving them</h2>
+<p>Drop files into the window or choose <strong>Add Files…</strong>. Choose <strong>Add Folder…</strong> to include subfolders and new downloads. Press <kbd>⌘R</kbd> to refresh. Removing a library link leaves the original on disk.</p>
+<h2>Organise a group</h2>
+<p>In PlateShelf 1.1, Command-click individual files, Shift-click a range or press <kbd>⌘A</kbd> in the library to select the current results. Add or remove tags in Details, or drag the selection onto a collection. Press <kbd>⌘Z</kbd> to undo the group edit.</p>
+<h2>Preview or open a file</h2>
+<p>Select one model and press Space for Quick Look or Return for a full preview. Drag to rotate, pinch to zoom and press Escape to go back. Choose <strong>Open With</strong> to send the original to another app. PlateBridge is optional and works with supported 3MF projects.</p>
+<p>Some files contain only toolpaths or use unsupported model data. You can still organise them. Files over 512 MiB and plates with over three million displayed triangles exceed the preview limits.</p>
+<h2>If a file is unavailable</h2>
+<p>Reconnect the drive, then choose <strong>Try Again</strong>. For a moved file, choose <strong>Locate File…</strong>. Check the selected file carefully before confirming a replacement.</p>
+<h2>If the library won’t open</h2>
+<p>Choose <strong>Reveal in Finder</strong> to locate the saved catalogue. Keep a copy before attempting repairs. After restoring a working copy, choose <strong>Retry</strong>. If you need help, email support before starting over.</p>
+<p><strong>Back Up and Start New…</strong> verifies a backup of the unreadable catalogue before starting an empty library. Your models stay on disk. The new library starts without the old links, tags, favourites and collections.</p>
+</main>
+<footer><span>PlateShelf for Mac · Greg Stienlet</span><a href="privacy/">Privacy policy</a></footer>
+</body>
+</html>
